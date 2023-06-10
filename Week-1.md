@@ -32,3 +32,11 @@ used to forward communication to independent networks
 ```
 
 ![Router - Network Layer](https://github.com/ponskillhub/Network/blob/main/img/router%20-%20network%20layer.png)
+
+## Servers and Clients
+
+# The physical layer
+
+# Data Link Layer
+
+![Ethernet Frame](https://github.com/ponskillhub/Network/blob/main/img/ethernet%20frame.png)
