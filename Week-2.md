@@ -15,6 +15,8 @@ Dynamic IP address
 
 ![IPv4 Address Class](https://github.com/ponskillhub/Network/blob/main/img/ipv4%20address%20class.png)
 
+![](https://github.com/ponskillhub/Network/blob/main/img/ipv4%20address%20class2.png)
+
 # Subnet
 
 ### without subnetting
