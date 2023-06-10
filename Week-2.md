@@ -21,6 +21,8 @@ Dynamic IP address
 
 # Subnet
 
+### private ip range
+
 ![](https://github.com/ponskillhub/Network/blob/main/img/private%20ip%20range.png)
 
 ### without subnetting
