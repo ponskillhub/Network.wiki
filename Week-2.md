@@ -24,3 +24,9 @@ Dynamic IP address
 ### with subnetting
 
 ![with subnetting](https://github.com/ponskillhub/Network/blob/main/img/with%20subnetting.png)
+
+## subnet masks
+
+```
+32 bit numbers that are normally written out as 4 octets in decimal
+```
