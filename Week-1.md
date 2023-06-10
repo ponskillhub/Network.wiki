@@ -39,4 +39,6 @@ used to forward communication to independent networks
 
 # Data Link Layer
 
+## Ethernet frame
+
 ![Ethernet Frame](https://github.com/ponskillhub/Network/blob/main/img/ethernet%20frame.png)
