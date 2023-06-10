@@ -17,6 +17,8 @@ Dynamic IP address
 
 ![](https://github.com/ponskillhub/Network/blob/main/img/ipv4%20address%20class2.png)
 
+![How to find the network class ?](https://github.com/ponskillhub/Network/blob/main/img/how%20to%20find%20the%20network%20class.png)
+
 # Subnet
 
 ### without subnetting
