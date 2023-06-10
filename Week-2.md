@@ -14,3 +14,13 @@ Dynamic IP address
 ### IPv4 Address class
 
 ![IPv4 Address Class](https://github.com/ponskillhub/Network/blob/main/img/ipv4%20address%20class.png)
+
+# Subnet
+
+### without subnetting
+
+![without subnetting](https://github.com/ponskillhub/Network/blob/main/img/without%20subnetting.png)
+
+### with subnetting
+
+![with subnetting](https://github.com/ponskillhub/Network/blob/main/img/with%20subnetting.png)
